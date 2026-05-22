@@ -180,7 +180,6 @@ def result(model, file_path):
             X, y = dataset(data, hand_data, delta, gamma, window_length)
             report = test(model, X, y)
             Percent += report
-            print(file_path[i][j], ", Report = ", report, "Parameters = ", delta, gamma, window_length)
     Percent = Percent / 27
     print(Percent)
 
